@@ -1,0 +1,2 @@
+We are hiring a Python Developer.
+Skills required: Python, Machine Learning, Git, SQL, Problem Solving.

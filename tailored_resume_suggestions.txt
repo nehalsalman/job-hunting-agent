@@ -1,0 +1,18 @@
+Tailored Resume Suggestions
+===========================
+
+Improve your resume based on job requirements:
+- Add experience related to python
+- Add experience related to machine learning
+- Add experience related to sql
+- Add experience related to git
+- Add experience related to problem solving
+
+Suggested resume bullets:
+- Developed Python-based projects
+- Used GitHub for version control
+- Applied problem-solving in projects
+
+Skills to improve:
+- machine learning
+- problem solving

@@ -1,0 +1,9 @@
+Job Analysis Report
+===================
+
+Skills found in job posters:
+- python
+- machine learning
+- sql
+- git
+- problem solving

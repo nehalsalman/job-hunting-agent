@@ -1,0 +1,77 @@
+Final Report
+============
+
+Job Analysis Report
+===================
+
+Skills found in job posters:
+- python
+- machine learning
+- sql
+- git
+- problem solving
+
+Skill Gap Report
+================
+
+Match Score: 60.0%
+
+Matched Skills:
+- python
+- sql
+- git
+
+Missing Skills:
+- machine learning
+- problem solving
+
+Tailored Resume Suggestions
+===========================
+
+Improve your resume based on job requirements:
+- Add experience related to python
+- Add experience related to machine learning
+- Add experience related to sql
+- Add experience related to git
+- Add experience related to problem solving
+
+Suggested resume bullets:
+- Developed Python-based projects
+- Used GitHub for version control
+- Applied problem-solving in projects
+
+Skills to improve:
+- machine learning
+- problem solving
+
+Interview Questions
+===================
+
+Technical Questions:
+- Explain python
+- How did you use python in a project?
+- Explain machine learning
+- How did you use machine learning in a project?
+- Explain sql
+- How did you use sql in a project?
+- Explain git
+- How did you use git in a project?
+- Explain problem solving
+- How did you use problem solving in a project?
+
+HR Questions:
+- Tell me about yourself
+- Why this role?
+- What are your strengths?
+
+From Knowledge Base:
+- Explain: --- FILE: kb.txt ---
+- Explain: - Always explain your projects clearly
+- Explain: - Prepare HR questions
+- Explain: - Practice communication skills
+- Explain: - Revise machine learning concepts
+
+Reminders
+==========
+
+- Follow up with ABC Tech

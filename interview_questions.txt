@@ -1,0 +1,26 @@
+Interview Questions
+===================
+
+Technical Questions:
+- Explain python
+- How did you use python in a project?
+- Explain machine learning
+- How did you use machine learning in a project?
+- Explain sql
+- How did you use sql in a project?
+- Explain git
+- How did you use git in a project?
+- Explain problem solving
+- How did you use problem solving in a project?
+
+HR Questions:
+- Tell me about yourself
+- Why this role?
+- What are your strengths?
+
+From Knowledge Base:
+- Explain: --- FILE: kb.txt ---
+- Explain: - Always explain your projects clearly
+- Explain: - Prepare HR questions
+- Explain: - Practice communication skills
+- Explain: - Revise machine learning concepts

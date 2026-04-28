@@ -1,0 +1,49 @@
+Nehal Salman
+Email: itsnehalsalman@gmail.com
+Phone: +923194035021
+LinkedIn: LinkedIn
+GitHub: GitHub
+
+EDUCATION
+BS Artificial Intelligence - FAST NUCES (2022 - Present)
+FSC Pre Medical - Punjab Group of Colleges (2020 - 2022)
+
+SKILLS
+Languages: Python, SQL, C++, JavaScript, R, PL/SQL, Assembly, C, HTML, CSS
+Frameworks: PyTorch, TensorFlow, Keras, Scikit-learn, FastAPI, Pandas, OpenCV
+Tools: Docker, Git, GitHub, Canva, CorelDRAW, VS Code
+Platforms: AWS, MySQL, Oracle, PostgreSQL, Google Colab, Kaggle
+
+WORK EXPERIENCE
+AI/ML Intern - Arch Technologies
+- Built customer churn prediction system using Python
+- Developed predictive ML models
+
+PROJECTS
+
+Signity - AI Pakistani Sign Language Translator
+- Built using React, Node.js, PostgreSQL
+- Used speech-to-text and NLP pipeline
+
+OncoVision - Explainable AI Diagnostics
+- Applied SHAP and LIME for model explainability
+
+Recommendation System - RAG Based
+- Used vector search and LLMs
+
+PhishDetect - Transformer Based Detection
+- Compared Zero-shot and fine-tuned LLMs
+
+MLOps Pipeline
+- Built using Docker, FastAPI, AWS, CI/CD
+
+ACADEMIC EXPERIENCE
+Teaching Assistant - Database Systems
+- Conducted quizzes, vivas, and assessments
+
+VOLUNTEER EXPERIENCE
+Sports Head - FAST Sports Guild
+- Managed events and teams
+
+INTERESTS
+AI Tools, Traveling, Cultural Events

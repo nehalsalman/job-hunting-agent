@@ -1,0 +1,13 @@
+Skill Gap Report
+================
+
+Match Score: 60.0%
+
+Matched Skills:
+- python
+- sql
+- git
+
+Missing Skills:
+- machine learning
+- problem solving
